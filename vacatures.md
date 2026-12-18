@@ -1,11 +1,11 @@
 # Vacatures overzicht
 
-_Laatst gegenereerd: 17/12/2026 om 08:00_
+_Laatst gegenereerd: 18/12/2026 om 08:00_
 
 
 ## Nils
 
-**Bijgewerkt:** 17/12/2026 om 06:55 — **40 vacatures**
+**Bijgewerkt:** 18/12/2026 om 06:59 — **38 vacatures**
 
 | Titel | Bedrijf | Locatie | Bron | Link |
 |---|---|---|---|---|
@@ -13,54 +13,55 @@ _Laatst gegenereerd: 17/12/2026 om 08:00_
 | Teamlead Technical Support – Gent | Experis | Location Gent | Experis | [Bekijk](https://experis.be/nl/vacancies/28211-teamlead-technical-support-gent/) |
 | international field service engineer | Belgie Vacature | Tubeke, Wallonië, België Wees een van de… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/international-field-service-engineer-at-belgie-vacature-4503271447) |
 | Field Services Engineer | Cytek Biosciences | Brussel, Brussels Hoofdstedelijk Gewest,… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/field-services-engineer-at-cytek-biosciences-4503090456) |
+| Associate Field Service Engineer Belgium & Luxembourg (d/f/m… | SCIEX | Brussel en omgeving Wees een van de eers… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/associate-field-service-engineer-belgium-luxembourg-d-f-m-at-sciex-4493843053) |
 | Junior Field Service Engineer | Madison Recruitment | Gent, Vlaanderen, België Wees een van de… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/junior-field-service-engineer-at-madison-recruitment-4502232037) |
-| Field Service Engineer - Belgium | Element Biosciences | Brussel en omgeving Wees een van de eers… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/field-service-engineer-belgium-at-element-biosciences-4501043989) |
+| Field Service Engineer - Internationaal | Lagom | Sint-Niklaas, Vlaanderen, België Wees ee… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/field-service-engineer-internationaal-at-lagom-4503486718) |
 | Field Services Technician Power | Schneider Electric | Ukkel, Brussels Hoofdstedelijk Gewest, B… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/field-services-technician-power-at-schneider-electric-4501823226) |
 | Field Service Technician / Elektrotechnisch monteur (f/m/d) | Hitachi Energy | Zaventem, Vlaanderen, België Actief aan… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/field-service-technician-elektrotechnisch-monteur-f-m-d-at-hitachi-energy-4459839904) |
-| Field Service Technician - Power Transformers High Voltage (… | Hitachi Energy | Zaventem, Vlaanderen, België Actief aan… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/field-service-technician-power-transformers-high-voltage-f-m-d-at-hitachi-energy-4467207486) |
+| Field Service Technician | Flowserve Corporation | Groot-Bijgaarden, Vlaanderen, België Act… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/field-service-technician-at-flowserve-corporation-4454512441) |
+| Field Services Engineer | KLEEMANN | Aalst, Vlaanderen, België Wees een van d… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/field-services-engineer-at-kleemann-4502006043) |
 | VIP IT Support Specialist | Netcompany | Brussel, Brussels Hoofdstedelijk Gewest,… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/vip-it-support-specialist-at-netcompany-4483903525) |
-| IT Helpdesk Technician | ITW Automotive Aftermarket Eur… | Sint-Niklaas, Vlaanderen, België 5 dagen… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/it-helpdesk-technician-at-itw-automotive-aftermarket-europe-4501501879) |
+| IT Support Engineer - L1 | AVASO Technology Solutions | Brussel, Brussels Hoofdstedelijk Gewest,… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/it-support-engineer-l1-at-avaso-technology-solutions-4198498451) |
+| IT Helpdesk Technician | ITW Automotive Aftermarket Eur… | Sint-Niklaas, Vlaanderen, België 6 dagen… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/it-helpdesk-technician-at-itw-automotive-aftermarket-europe-4501501879) |
 | Information Technology Support Engineer | Ampstek | Vilvoorde, Vlaanderen, België Wees een v… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/information-technology-support-engineer-at-ampstek-4501454791) |
-| IT Workplace Support | MSIG Europe | Brussel en omgeving 6 dagen geleden | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/it-workplace-support-at-msig-europe-4500697371) |
-| IT Field Services Technician | DEXIS | Mechelen, Vlaanderen, België 12 uur gele… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/it-field-services-technician-at-dexis-4478415108) |
+| IT Field Services Technician | DEXIS | Mechelen, Vlaanderen, België 1 dag geled… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/it-field-services-technician-at-dexis-4478415108) |
 | Workplace Support | MSIG Europe | Brussel, Brussels Hoofdstedelijk Gewest,… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/workplace-support-at-msig-europe-4502179088) |
-| Junior IT Service Desk Officer Workplace Support | Deloitte | Zaventem, Vlaanderen, België 3 dagen gel… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/junior-it-service-desk-officer-workplace-support-at-deloitte-4483474795) |
-| Technical Support Engineer | Aiden | Mechelen, Vlaanderen, België 6 dagen gel… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/technical-support-engineer-at-aiden-4495088921) |
+| Junior IT Service Desk Officer Workplace Support | Deloitte | Zaventem, Vlaanderen, België Actief aan… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/junior-it-service-desk-officer-workplace-support-at-deloitte-4483474795) |
+| Application Support Agent Junior (Permanent Position) | Netcompany | Brussel, Brussels Hoofdstedelijk Gewest,… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/application-support-agent-junior-permanent-position-at-netcompany-4502018025) |
 | Technical Support Engineer . | Nedap | Vilvoorde, Vlaanderen, België Actief aan… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/technical-support-engineer-at-nedap-4483599024) |
-| Automotive Technical Support Engineer | MORO TECHNOLOGY CORPORATION | Zaventem, Vlaanderen, België Wees een va… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/automotive-technical-support-engineer-at-moro-technology-corporation-4502649184) |
-| Technical Support Engineer | Lansweeper | Gent, Vlaanderen, België 1 dag geleden | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/technical-support-engineer-at-lansweeper-4475842433) |
+| Automotive Technical Support Engineer | MORO TECHNOLOGY CORPORATION | Zaventem, Vlaanderen, België 2 dagen gel… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/automotive-technical-support-engineer-at-moro-technology-corporation-4502649184) |
+| Technical Support Engineer | Lansweeper | Gent, Vlaanderen, België 2 dagen geleden | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/technical-support-engineer-at-lansweeper-4475842433) |
 | international field service engineer | Select HR | tubize, Waals-Brabant, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=632001378657316417) |
 | FIELD SERVICE ENGINEER | A&S Careers | Brussels, Neder-over-Heembeek, Walloon B… | Talent.com | [Bekijk](https://be.talent.com/view?id=646877639053421345) |
-| Field Service Engineer | Getinge | Groot-Bijgaarden, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=534435656562837478) |
-| Field Service Engineer | Michael Page | Brussels City, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=637868107302897445) |
 | Field Service Engineer | Bio-Techne | Brussels | Talent.com | [Bekijk](https://be.talent.com/view?id=645797289429042429) |
-| EV Field Service Engineer - Belgium | Sungrow - EMEA | Brussels, Anderlecht, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=646633200626174482) |
-| Senior Field Service Technician Power | Schneider Electric | Uccle, BRU, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=649998379003684566) |
-| ICT Support (Temporary contract) - Industry - Brussels | Michael Page | Bruxelles, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=646967033135826292) |
-| Data Privacy Consultant – ICT Risk | Capco | Brussels | Talent.com | [Bekijk](https://be.talent.com/view?id=644899577836998696) |
-| Office & Support Manager | Bright Plus | LOKEREN, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=648860149685562241) |
+| Field Service Engineer | Getinge | Groot-Bijgaarden, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=534435656562837478) |
+| Senior Field Service Engineer - Benelux | Sungrow - EMEA | Brussels, Anderlecht, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=616127407106107241) |
+| ICT Support (Temporary contract) - Industry - Brussels | Michael Page | Brussels City, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=646967005117547892) |
 | Administratief Support (maritiem) | Start People Zelzate | GENT, Oost-Vlaanderen, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=646879862608430452) |
-| customer service support | Robert Walters | Zaventem, Flemish Brabant | Talent.com | [Bekijk](https://be.talent.com/view?id=625614330870442347) |
 | Sales Support - Interieur & Werkplekinrichting | Sales Talents | Zaventem, Brussels | Talent.com | [Bekijk](https://be.talent.com/view?id=648560597553195905) |
+| team lead sales support | Vinçotte | Vilvoorde, Flemish Brabant, België | Talent.com | [Bekijk](https://be.talent.com/view?id=648560612375473025) |
 | IT Support Manager | VINCI Energies Belgium | Haaltert | Talent.com | [Bekijk](https://be.talent.com/view?id=644915011314386612) |
 | IT Support (part-time) | Sarawak Belux | Dilbeek, Vlaams Gewest, Belgium | Talent.com | [Bekijk](https://be.talent.com/view?id=650738495739597841) |
 | Lab IT Support Engineer (Ghent) | D-ploy | Ghent, Flanders, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=647783033878686497) |
-| IT Support Technician (On-Call) Belgium | ITProposal | Brussels, Belgium | Talent.com | [Bekijk](https://be.talent.com/view?id=629828519595937648) |
+| IT Support Manager (Information Technology/Software) | Black Pen Recruitment | Brussels, Belgium | Talent.com | [Bekijk](https://be.talent.com/view?id=637868423751401765) |
+| IT Support Technician (On-Call) Belgium | ITProposal | Brussels, Belgium | Talent.com | [Bekijk](https://be.talent.com/view?id=629476538438589940) |
 | Junior IT Support - Business Services - Brussels | Michael Page | Bruxelles, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=633863848521957889) |
 | IT Engineer Industrial Systems | Select HR | Vilvoorde, Vlaams-Brabant, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=648560585363565441) |
-| Technicien Support IT – L1 Resident Engineer (H/F/X) | Profile Group | Etterbeek, Bruxelles-Capitale, Belgium | Talent.com | [Bekijk](https://be.talent.com/view?id=644459954536517611) |
 
 ## Kristel
 
-**Bijgewerkt:** 17/12/2026 om 06:55 — **8 vacatures**
+**Bijgewerkt:** 18/12/2026 om 06:59 — **11 vacatures**
 
 | Titel | Bedrijf | Locatie | Bron | Link |
 |---|---|---|---|---|
+| Regional HR Manager (EURA) | Human8 | Gent, Vlaanderen, België 20 uur geleden | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/regional-hr-manager-eura-at-human8-4494665823) |
+| Freelance BeLux HR Manager – Region Vilvoorde | Tenos HR & Finance Consulting | Vilvoorde, Vlaanderen, België Wees een v… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/freelance-belux-hr-manager-%E2%80%93-region-vilvoorde-at-tenos-hr-finance-consulting-4503747874) |
 | Senior Manager - HR Transformation - Workforce & Organizatio… | Capgemini Invent | Brussel, Brussels Hoofdstedelijk Gewest,… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/senior-manager-hr-transformation-workforce-organization-at-capgemini-invent-4492399171) |
 | Personeelsmanager | Entiris | Mechelen, Vlaanderen, België Wees een va… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/personeelsmanager-at-entiris-4501337126) |
 | Business Unit Lead HR | In4Matic | Gent, Vlaanderen, België Wees een van de… | LinkedIn | [Bekijk](https://be.linkedin.com/jobs/view/business-unit-lead-hr-at-in4matic-4492364264) |
 | HR Director, Securitas Technology Belgium | Securitas | Brussels, Belgium | Talent.com | [Bekijk](https://be.talent.com/view?id=643709498757491495) |
 | HR Business Partner | Robert Walters | Sint-Pieters-Leeuw, Flemish Brabant | Talent.com | [Bekijk](https://be.talent.com/view?id=649509753833401217) |
-| Head of People & Culture | Michael Page | Brussels City, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=642679424295573779) |
+| Senior HR Manager | Care-Ion NV | AALST, Belgium | Talent.com | [Bekijk](https://be.talent.com/view?id=647798452585170292) |
 | Head of Talent Acquisition | The Adecco Group | Groot-Bijgaarden | Talent.com | [Bekijk](https://be.talent.com/view?id=644899567805534248) |
 | People Manager Java | Sopra Steria | Brussels | Talent.com | [Bekijk](https://be.talent.com/view?id=644900012189746868) |
+| Head of People & Culture | Michael Page | Bruxelles, BE | Talent.com | [Bekijk](https://be.talent.com/view?id=642679451404671251) |
